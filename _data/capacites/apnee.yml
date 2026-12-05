@@ -10,7 +10,7 @@ blanc:
       - "Nager"
   - champ: "Critères d'évaluation"
     texte:
-      - "Apnée 1 minutes en statique"
+      - "Apnée 30 secondes en statique"
       - "Apnée sur 10 mètres"
   - champ: "Organisation"
     texte:
@@ -29,7 +29,7 @@ seances:
       - champ: "Description des exercices"
         texte:
           - "Ex1: Apnée statique sur inspiration 20sec"
-          - "Ex2: Apnée statique sur inspiration 1min"
+          - "Ex2: Apnée statique sur inspiration 30sec"
           - "Ex3: Apnée dynamique en surface sur 10m"
       - champ: "Points clés à donner aux élèves"
         texte:
