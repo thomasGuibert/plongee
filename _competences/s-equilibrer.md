@@ -11,7 +11,7 @@ source_page: 9
 capacites:
   - nom: "Présentation du gilet de stabilisation"
     id: "gestion-du-gilet"
-  - nom: "Initiation utilisation gilet"
+  - nom: "Initiation utilisation gilet de stabilisation"
     id: "initiation-utilisation-gilet"
   - nom: "Poumon ballast"
     id: "poumon-ballast"
