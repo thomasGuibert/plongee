@@ -16,6 +16,7 @@ blanc:
     texte:
       - "Bord de la piscine"
       - "Pas de profondeur"
+      - "Frite planche et plomb à 10m"
 seances:
   - titre: "Apnée sur inspiration"
     champs:
