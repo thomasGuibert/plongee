@@ -13,6 +13,8 @@ capacites:
     id: "gestion-du-gilet"
   - nom: "Poumon ballast"
     id: "poumon-ballast"
+  - nom: "Initiation utilisation gilet"
+    id: "initiation-utilisation-gilet"
 layout: "competence"
 title: "S'équilibrer"
 ---
