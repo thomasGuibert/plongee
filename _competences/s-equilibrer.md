@@ -11,10 +11,10 @@ source_page: 9
 capacites:
   - nom: "Présentation du gilet de stabilisation"
     id: "gestion-du-gilet"
-  - nom: "Poumon ballast"
-    id: "poumon-ballast"
   - nom: "Initiation utilisation gilet"
     id: "initiation-utilisation-gilet"
+  - nom: "Poumon ballast"
+    id: "poumon-ballast"
 layout: "competence"
 title: "S'équilibrer"
 ---
