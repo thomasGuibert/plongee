@@ -20,13 +20,14 @@ seances:
     champs:
       - champ: "Objectif de séance"
         texte:
-          - "Trouver les commandes et les utiliser a bonne escient"
+          - "Trouver les commandes et les utiliser a bon escient"
       - champ: "Justification"
         texte:
           - "Se trouver au même niveau que le GP"
       - champ: "Description des exercices"
         texte:
           - "Gilet plein en surface, purger avec direct systèm puis gilet vide a genoux"
+          - "Remonter en gonflant un peu le gilet"
           - "Gilet plein en surface, purger avec purge rapide haute puis gilet vide a genoux"
           - "Gilet avec un peu d'air au fond, vider sur le côté fesse en l'air puis gilet vide allongé au fond"
       - champ: "Points clés à donner aux élèves"
