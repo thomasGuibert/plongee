@@ -1,0 +1,38 @@
+blanc:
+  - champ: "Objectif final"
+    texte: []
+  - champ: "Position dans la formation"
+    texte: []
+  - champ: "Prérequis"
+    texte: []
+  - champ: "Critères d'évaluation"
+    texte: []
+  - champ: "Organisation"
+    texte: []
+seances:
+  - titre: "Utiliser la bonne commande pour la bonne action"
+    champs:
+      - champ: "Objectif de séance"
+        texte:
+          - "Trouver les commandes et les utiliser a bonne escient"
+      - champ: "Justification"
+        texte:
+          - "Se trouver au même niveau que le GP"
+      - champ: "Description des exercices"
+        texte:
+          - "Gilet plein en surface, purger avec direct systèm puis gilet vide a genoux"
+          - "Gilet plein en surface, purger avec purge rapide haute puis gilet vide a genoux"
+          - "Gilet avec un peu d'air au fond, vider sur le côté fesse en l'air puis gilet vide allongé au fond"
+      - champ: "Points clés à donner aux élèves"
+        texte: []
+      - champ: "Consignes de sécurité"
+        texte: []
+      - champ: "Communication spécifique"
+        texte: []
+      - champ: "Prochaine séance"
+        texte: []
+      - champ: "Notes"
+        texte: []
+fautes:
+  champ: "Fautes classiques et correctifs"
+  texte: []
