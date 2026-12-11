@@ -13,7 +13,8 @@ blanc:
     texte:
       - "Se tient au niveau du GP pdt toute la séance"
   - champ: "Organisation"
-    texte: []
+    texte:
+      - "Toute la piscine"
 seances:
   - titre: "Utiliser la bonne commande pour la bonne action"
     champs:
@@ -49,4 +50,7 @@ seances:
         texte: []
 fautes:
   champ: "Fautes classiques et correctifs"
-  texte: []
+  texte:
+    - "Direct systèm vers le bas"
+    - "Utiliser la mauvaise purge"
+    - "Pression trop fortes"
