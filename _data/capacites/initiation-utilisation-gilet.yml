@@ -1,13 +1,13 @@
 blanc:
   - champ: "Objectif final"
     texte:
-      - "Se stabiliser au gilet pour suivre le GP"
+      - "Être a la bonne hauteur pour suivre le GP"
   - champ: "Position dans la formation"
     texte:
-      - "Début/Milieu"
+      - "Début"
   - champ: "Prérequis"
     texte:
-      - "Gréage/degreage"
+      - "Gréage/Degreage"
       - "Caplage/Declaplage"
   - champ: "Critères d'évaluation"
     texte:
