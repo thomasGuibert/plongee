@@ -1,12 +1,17 @@
 blanc:
   - champ: "Objectif final"
-    texte: []
+    texte:
+      - "Se stabiliser au gilet pour suivre le GP"
   - champ: "Position dans la formation"
-    texte: []
+    texte:
+      - "Début/Milieu"
   - champ: "Prérequis"
-    texte: []
+    texte:
+      - "Gréage/degreage"
+      - "Caplage/Declaplage"
   - champ: "Critères d'évaluation"
-    texte: []
+    texte:
+      - "Se tient au niveau du GP pdt toute la séance"
   - champ: "Organisation"
     texte: []
 seances:
@@ -24,13 +29,22 @@ seances:
           - "Gilet plein en surface, purger avec purge rapide haute puis gilet vide a genoux"
           - "Gilet avec un peu d'air au fond, vider sur le côté fesse en l'air puis gilet vide allongé au fond"
       - champ: "Points clés à donner aux élèves"
-        texte: []
+        texte:
+          - "Direct systèm vers le haut"
+          - "L'air va vers la surface"
+          - "Respiration continue"
       - champ: "Consignes de sécurité"
-        texte: []
+        texte:
+          - "Bord du bassin"
+          - "Petit bain"
       - champ: "Communication spécifique"
-        texte: []
+        texte:
+          - "Remontée descendre"
+          - "Purger gonfler"
       - champ: "Prochaine séance"
-        texte: []
+        texte:
+          - "REC"
+          - "Puis la même chose à 3m"
       - champ: "Notes"
         texte: []
 fautes:
