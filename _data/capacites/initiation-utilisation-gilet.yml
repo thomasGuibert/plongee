@@ -49,7 +49,7 @@ seances:
           - "Puis la même chose à 3m"
       - champ: "Notes"
         texte:
-          - "Obj en +: trouver ses purges"
+          - "Obj en +: trouver ses purges sans les chercher"
           - "Expliquer les volumes ?"
           - "REC en prérequis"
           - "Attention sur la remontée en gonflant (façon de passer le message)"
