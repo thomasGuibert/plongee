@@ -51,6 +51,7 @@ seances:
         texte:
           - "Obj en +: trouver ses purges"
           - "Expliquer les volumes ?"
+          - "REC en prérequis"
 fautes:
   champ: "Fautes classiques et correctifs"
   texte:
