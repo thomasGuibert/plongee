@@ -52,6 +52,7 @@ seances:
           - "Obj en +: trouver ses purges"
           - "Expliquer les volumes ?"
           - "REC en prérequis"
+          - "Attention sur la remontée en gonflant (façon de passer le message)"
 fautes:
   champ: "Fautes classiques et correctifs"
   texte:
