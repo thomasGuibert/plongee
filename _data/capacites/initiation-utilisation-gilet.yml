@@ -48,7 +48,9 @@ seances:
           - "REC"
           - "Puis la même chose à 3m"
       - champ: "Notes"
-        texte: []
+        texte:
+          - "Obj en +: trouver ses purges"
+          - "Expliquer les volumes ?"
 fautes:
   champ: "Fautes classiques et correctifs"
   texte:
