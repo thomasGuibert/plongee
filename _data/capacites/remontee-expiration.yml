@@ -1,0 +1,58 @@
+blanc:
+  - champ: "Objectif final"
+    texte:
+      - "Retour en surface en sécurité"
+  - champ: "Position dans la formation"
+    texte:
+      - "Début"
+  - champ: "Prérequis"
+    texte:
+      - "Palmage de sustentation"
+      - "Utilisation gilet"
+      - "(Poumon ballast)"
+  - champ: "Critères d'évaluation"
+    texte:
+      - "Reste en dessous du GP lors de la remontée"
+      - "Il n'y a que la purge d'utilisé"
+      - "Expiration continue"
+  - champ: "Organisation"
+    texte:
+      - "Frite a 3m -&gt; 20 sec"
+seances:
+  - titre: "Initiation REC"
+    champs:
+      - champ: "Objectif de séance"
+        texte:
+          - "Remontée assisté du GP"
+      - champ: "Justification"
+        texte:
+          - "Fin de plongée retour surface"
+      - champ: "Description des exercices"
+        texte:
+          - "Hors bassin 3m en 20sec avec expiration"
+          - "A 1m50 vérification du décollage et du gonflage en surface"
+          - "A 3m, rec assisté"
+      - champ: "Points clés à donner aux élèves"
+        texte:
+          - "Expirer"
+          - "Purger le gilet si vitesse trop rapide"
+          - "Palmage pour démarrer"
+      - champ: "Consignes de sécurité"
+        texte:
+          - "Expirer"
+          - "Vitesse de remontée"
+      - champ: "Communication spécifique"
+        texte:
+          - "Monter"
+          - "Souffler"
+          - "Palmer"
+      - champ: "Prochaine séance"
+        texte:
+          - "En autonomie"
+      - champ: "Notes"
+        texte: []
+fautes:
+  champ: "Fautes classiques et correctifs"
+  texte:
+    - "Retiens sa respiration"
+    - "Ne vide pas le gilet"
